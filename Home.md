@@ -16,7 +16,7 @@ Namespaces:
 * [Eco.EM.Framework.API]()
 * [Eco.EM.Framework.ChatBase]()
 * * [Chatbase Extended]()
-* [Eco.EM.Framework.Components]()
+* Eco.EM.Framework.Components
 * * [Animal Trapping]()
 * * [Autodoor]()
 * * [Passive Crafting]()
