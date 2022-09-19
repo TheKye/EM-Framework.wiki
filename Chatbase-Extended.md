@@ -23,7 +23,7 @@ using Eco.EM.Framework.ChatBase;
 
 Below are all the Methods you can use listed in Alphabetical order
 
-Each Method is named the Same as its counter part in the Chat Base for clarity, so i won't be providing a full explanation on each Method as the explanations are available on the Chat Base Web Page located here: [Chat Base](chat-base)
+Each Method is named the Same as its counter part in the Chat Base for clarity, so i won't be providing a full explanation on each Method as the explanations are available on the Chat Base Web Page located here: [Chat Base](Eco.EM.Framework.ChatBase#)
 
 Every Method Starts With CB to prevent conflicts just in case you wish to make your own custom wrappers as well.
 
