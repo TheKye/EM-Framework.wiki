@@ -7,7 +7,7 @@
 ### [Eco.EM.Framework.ChatBase](Eco.EM.Framework.ChatBase)
 * #### [Chatbase Extended](Chatbase-Extended)
 ### Eco.EM.Framework.Components
-* #### [Animal Trapping](Animal Trapping)
+* #### [Animal Trapping](Animal-Trapping)
 * #### [Autodoor](Autodoor)
 * #### [Passive Crafting](Passive-Crafting)
 ### [Eco.EM.Framework.Discord](Eco.EM.Framework.Discord)
