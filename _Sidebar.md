@@ -1,5 +1,5 @@
 # Introduction
-### [Welcome]()
+### [Welcome](https://github.com/TheKye/EM-Framework/wiki)
 
 # Documentation
 ### [Eco.EM.Framework](Eco.EM.Framework)
