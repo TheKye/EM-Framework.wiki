@@ -1,6 +1,9 @@
 # Introduction
 ### [Welcome](https://github.com/TheKye/EM-Framework/wiki)
 
+# How To
+### [EM Configure](https://wiki.elixrmods.com/Wiki/EM-Framework)
+
 # Documentation
 ### [Eco.EM.Framework](Eco.EM.Framework)
 ### [Eco.EM.Framework.API](Eco.EM.Framework.API)
