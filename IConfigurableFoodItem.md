@@ -29,7 +29,8 @@ private static readonly FoodItemModel defaults = new(
     carbs: 2, 
     fat: 5, 
     protein: 7, 
-    vitamins: 1
+    vitamins: 1,
+    shelflife: 24
 );
 ```
 
@@ -99,19 +100,19 @@ Anything Marked with an Asterixis (*) is Required (Attributes Not Included)
         public override LocString DisplayDescription => Localizer.DoStr("Descrpition");
 
         private static readonly FoodItemModel defaults = new(
-          typeof(RandomItem), 
-          "Random", 
-          calories: 300, 
-          carbs: 2, 
-          fat: 5, 
-          protein: 7, 
-          vitamins: 1,
-          shelflife: 24
+          typeof(RandomItem), *
+          "Random", *
+          calories: 300, *
+          carbs: 2, *
+          fat: 5, *
+          protein: 7, *
+          vitamins: 1, *
+          shelflife: 24 *
         );
 
-        public override float Calories => EMFoodItemResolver.Obj.ResolveCalories(this);
-        public override Nutrients Nutrition => EMFoodItemResolver.Obj.ResolveNutrients(this);
-        protected override int BaseShelfLife                  => EMFoodItemResolver.Obj.ResolveShelfLife(this);
+        public override float Calories => EMFoodItemResolver.Obj.ResolveCalories(this); *
+        public override Nutrients Nutrition => EMFoodItemResolver.Obj.ResolveNutrients(this); *
+        protected override int BaseShelfLife                  => EMFoodItemResolver.Obj.ResolveShelfLife(this); *
         static RandomItem() => EMFoodItemResolver.AddDefaults(defaults);
     }
 ```
