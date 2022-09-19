@@ -14,7 +14,6 @@ For Server owners / Admins we have added a permissions system in the 2.0.0 relea
 Namespaces:
 * [Eco.EM.Framework](Eco.EM.Framework)
 * [Eco.EM.Framework.API]()
-* [Eco.EM.Framework.Attributes]()
 * [Eco.EM.Framework.ChatBase]()
 * * [Chatbase Extended]()
 * [Eco.EM.Framework.Components]()
