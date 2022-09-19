@@ -19,9 +19,9 @@ using Eco.EM.Framework.ChatBase;
 
 * * *
 
-### With the New Chat Base Overhaul we have added in a bunch of new things. In this documentation i have Split it all up into sections for new changes.
+With the New Chat Base Overhaul we have added in a bunch of new things. In this documentation i have Split it all up into sections for new changes.
 
-##### If you find the Chat Base a bit too complicated to use, you can use the [Chat Base Extended](Page/6) Instead as that is a streamlined Process
+If you find the Chat Base a bit too complicated to use, you can use the [Chat Base Extended](Page/6) Instead as that is a streamlined Process
 
 * * *
 
@@ -39,17 +39,17 @@ ChatBase.Send(new ChatBase.MessageType(param));
 
 In this example ChatBase.MessageType is one of the Available Message Types Below:
 
-*   [ChatBase.Announcement](#ChatBase.Announcement)
-*   [ChatBase.Chat        ](#ChatBase.Chat)
-*   [ChatBase.Error       ](#ChatBase.Error)
-*   [ChatBase.Info        ](#ChatBase.Info)
-*   [ChatBase.InfoBox     ](#ChatBase.InfoBox)
-*   [ChatBase.InfoPane    ](#ChatBase.InfoPane)
-*   [ChatBase.Mail        ](#ChatBase.Mail)
-*   [ChatBase.Message     ](#ChatBase.Message)
-*   [ChatBase.OkBox       ](#ChatBase.OkBox)
-*   [ChatBase.Warning     ](#ChatBase.Warning)
-*   [ChatBase.Whisper     ](#ChatBase.Whisper)
+*   [ChatBase.Announcement](#ChatBaseAnnouncement)
+*   [ChatBase.Chat        ](#ChatBaseChat)
+*   [ChatBase.Error       ](#ChatBaseError)
+*   [ChatBase.Info        ](#ChatBaseInfo)
+*   [ChatBase.InfoBox     ](#ChatBaseInfoBox)
+*   [ChatBase.InfoPane    ](#ChatBaseInfoPane)
+*   [ChatBase.Mail        ](#ChatBaseMail)
+*   [ChatBase.Message     ](#ChatBaseMessage)
+*   [ChatBase.OkBox       ](#ChatBaseOkBox)
+*   [ChatBase.Warning     ](#ChatBaseWarning)
+*   [ChatBase.Whisper     ](#ChatBaseWhisper)
 
 More Information on Each of these Message Types can be found below, Each one Also has a different set of Parameters and different ways to use them
 
