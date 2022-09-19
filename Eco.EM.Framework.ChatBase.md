@@ -55,7 +55,7 @@ More Information on Each of these Message Types can be found below, Each one Als
 
 * * *
 
-#### ChatBase.Announcement{#ChatBase.Announcement}
+#### ChatBase.Announcement
 
 ChatBase.Announcement is a simple little sending method for sending an "Announcement" To all users on the server
 
@@ -113,7 +113,7 @@ ChatBase.Send(new ChatBase.Announcement(content, sendToChat: true));
 
 * * *
 
-#### ChatBase.Chat{#ChatBase.Chat}
+#### ChatBase.Chat
 
 ChatBase.Chat is a simple little sending method for sending a message to the chat to either a single user or all users on the server at that time
 
@@ -180,7 +180,7 @@ ChatBase.Send(new ChatBase.Chat(content, ChatBase.MessageType.Permanent, Default
 
 * * *
 
-#### ChatBase.Error{#ChatBase.Error}
+#### ChatBase.Error
 
 ChatBase.Error is a simple little sending method for sending an error message to either a single user or all users on the server at that time
 
@@ -205,7 +205,7 @@ ChatBase.Send(new ChatBase.Error(string content, Player player));
 
 * * *
 
-#### ChatBase.Info{#ChatBase.Info}
+#### ChatBase.Info
 
 ChatBase.Info is a simple little sending method for sending an info message to either a single user or all users on the server at that time
 
@@ -230,7 +230,7 @@ ChatBase.Send(new ChatBase.Info(string content, Player player));
 
 * * *
 
-#### ChatBase.InfoBox{#ChatBase.InfoBox}
+#### ChatBase.InfoBox
 
 ChatBase.InfoBox is a simple little sending method for sending an info message to either a single user or all users on the server at that time
 
@@ -255,7 +255,7 @@ ChatBase.Send(new ChatBase.InfoBox(string content, Player player));
 
 * * *
 
-#### ChatBase.InfoPane{#ChatBase.InfoPane}
+#### ChatBase.InfoPane
 
 ChatBase.InfoPane is a simple way to post Info Panels, Info Panels are a UI Based system that can display text in a beautiful way
 
@@ -314,7 +314,7 @@ ChatBase.Send(new ChatBase.InfoPane(string title, string content, bool messageTy
 
 * * *
 
-#### ChatBase.Mail{#ChatBase.Mail}
+#### ChatBase.Mail
 
 ChatBase.Mail Makes sending to the mailboxes of users nice and easy!
 
@@ -348,7 +348,7 @@ ChatBase.Send(new ChatBase.Mail(string content, string tag, Player player));
 
 * * *
 
-#### ChatBase.Message{#ChatBase.Message}
+#### ChatBase.Message
 
 ChatBase.Message is probably the Hardest sending method to use but it is the most versatile, it has many options and overloads you can use to make it the most flexible sending method.
 
@@ -423,7 +423,7 @@ ChatBase.Message will take a bit to get a handle on and might be very confusing 
 
 * * *
 
-#### ChatBase.OKBox{#ChatBase.OKBox}
+#### ChatBase.OKBox
 
 ChatBase.OkBox is a simple little sending method for sending an Ok Box to either a single user or all users on the server at that time
 
@@ -448,7 +448,7 @@ ChatBase.Send(new ChatBase.OkBox(string content, Player player));
 
 * * *
 
-#### ChatBase.Warning{#ChatBase.Warning}
+#### ChatBase.Warning
 
 ChatBase.Warning is a simple little sending method for sending a warning message to either a single user or all users on the server at that time
 
@@ -473,7 +473,7 @@ ChatBase.Send(new ChatBase.Warning(string content, Player player));
 
 * * *
 
-#### ChatBase.Whisper{#ChatBase.Whisper}
+#### ChatBase.Whisper
 
 ChatBase.Whisper is a simple little sending method for sending an info message to either a single user or all users on the server at that time
 
