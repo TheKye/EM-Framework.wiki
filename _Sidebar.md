@@ -22,7 +22,7 @@
 ### Eco.EM.Framework.Resolvers
 * #### [IConfigurableRecipe](IConfigurableRecipe)
 * #### [IRecipeOverride](IRecipeOverride)
-* #### [EMIngredient](IConfigurableRecipe#EMIngredient])/[EMCraftable](IConfigurableRecipe#EMCraftable)
+* #### [EMIngredient](IConfigurableRecipe#EMIngredient)/[EMCraftable](IConfigurableRecipe#EMCraftable)
 * #### [ILinkRadiusObject](ILinkRadiusObject)
 * #### [IStorageSlotObject](IStorageSlotObject)
 * #### [IConfigurableFoodItem](IConfigurableFoodItem)
