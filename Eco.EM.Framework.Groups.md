@@ -5,7 +5,7 @@ Here you will find the documentation on the features in the Groups part of the f
 
 Documentation may be incomplete and might need additions, we will update this when we can.
 
-For Server owner/Admin Details on using the Groups System check out the [Introduction Page](#groups-system)
+For Server owner/Admin Details on using the Groups System check out the [Introduction Page](https://github.com/TheKye/EM-Framework/wiki#groups-system)
 
 Usage:
 
