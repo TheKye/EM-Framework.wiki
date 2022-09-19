@@ -28,6 +28,7 @@
 * #### [IConfigurableFoodItem](IConfigurableFoodItem)
 * #### [IConfigurableHousing](IConfigurableHousing)
 * #### [IConfigurableVehicle](IConfigurableVehicle)
+### [Eco.EM.Framework.Text](Eco.EM.Framework.Text)
 ### [Eco.EM.Framework.UI](Eco.EM.Framework.UI)
 ### [Eco.EM.Framework.Utils](Eco.EM.Framework.Utils)
 ### [Eco.EM.Framework.VersioningTools](Eco.EM.Framework.VersioningTools)
