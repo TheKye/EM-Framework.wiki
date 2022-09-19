@@ -5,7 +5,7 @@ We have added in some web requests for you to use easily enough with your applic
 
 ## Get Requests
 
-`GET http://{address}:{webserverport}/elixr-mods/framework/api/v1/get-recipes` : Will get list of recipes in that server
+`GET http://{address}:{webserverport}/elixr-mods/framework/api/v1/get-recipes` : Will get list of recipes in that server, This includes modded recipes and mod added recipes
 
 `GET http://{address}:{webserverport}/elixr-mods/framework/api/v1/api-check` : just a basic check to see if you can access the api
 
