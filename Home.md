@@ -52,7 +52,7 @@ Some Aspects of each namespace has Very Intricate Methods and systems so, Those 
 
 ## For Server Owners
 
-### Groups System{#groups}
+### Groups System
 
 What do groups offer you as a server owner?
 
@@ -135,7 +135,7 @@ Config File Structure - If you are not comfortable editing this file then please
 ```                
 ---
 
-### Permissions System{#permissions}
+### Permissions System
 
 The Permissions Part of the permissions system is what we use for granting groups use of commands and more.
 
