@@ -10,7 +10,21 @@ Usage:
 using Eco.EM.Framework;
 ``` 
 
-#### Extras - These are mostly used by us, but you can use them too.
+### Attributes
+
+We have added in some custom attributes that you can use in your mods to be ignored by other mods for what ever reason
+
+(Modder implementation of ignore systems may be required)
+
+`IgnoreStackSizeAttribute` - Used to tell the EM Stack Size Resolver to ignore this items Stack Size so it can't be changed
+
+`IgnoreSkillAttribute` - Used to specify this skill should be ignored by x system
+
+`IgnoreItemAttribute` - Used to state ignore this item
+
+`IgnoreAttribute` - a general ignore attribute
+
+### Extras - These are mostly used by us, but you can use them too.
 
 `Defaults.saveLocation` - This is a string where all default configs are saved to using the file manager ( See [Eco.EM.Framework.FileManger](Eco.EM.Framework.FileManager) )
 
