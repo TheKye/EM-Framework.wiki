@@ -5,7 +5,7 @@ Here you will find the documentation on the features in the Chat Base part of th
 
 Documentation may be incomplete and might need additions, we will update this when we can.
 
-**Notice!** As Of EM Framework Version 2.3 The Chat Base has Changed a bit and includes the New [Chat Base Extended](Page/6) To simplify using the Chat Base.
+**Notice!** As Of EM Framework Version 2.3 The Chat Base has Changed a bit and includes the New [Chat Base Extended](Chatbase Extended) To simplify using the Chat Base.
 
 I have also updated the Documentation here to better reflect all the things you can do in the chat base with better explanations on all the components.
 
@@ -21,7 +21,7 @@ using Eco.EM.Framework.ChatBase;
 
 With the New Chat Base Overhaul we have added in a bunch of new things. In this documentation i have Split it all up into sections for new changes.
 
-If you find the Chat Base a bit too complicated to use, you can use the [Chat Base Extended](Page/6) Instead as that is a streamlined Process
+If you find the Chat Base a bit too complicated to use, you can use the [Chat Base Extended](Chatbase Extended) Instead as that is a streamlined Process
 
 * * *
 
