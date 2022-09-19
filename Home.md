@@ -12,7 +12,7 @@ The EM Framework has many features and namespaces, here you will find a list of 
 For Server owners / Admins we have added a permissions system in the 2.0.0 release that helps you to give users access to special commands and more through groups: IE: Bob donated and you add bob to the VIP group, You also let the vip group fly, More can be found in the Groups section
 
 Namespaces:
-* [Eco.EM.Framework]()
+* [Eco.EM.Framework](Eco.EM.Framework)
 * [Eco.EM.Framework.API]()
 * [Eco.EM.Framework.Attributes]()
 * [Eco.EM.Framework.ChatBase]()
